@@ -1,0 +1,187 @@
+:root {
+  --font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #000000;
+  font-family: var(--font-family);
+  font-weight: normal;
+  font-style: normal;
+}
+
+.noscroll {
+  overflow: hidden;
+  -ms-touch-action: none;
+      touch-action: none;
+}
+
+* {
+  background-repeat: no-repeat;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.wrapper {
+  min-height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  overflow: hidden;
+  max-width: 576px;
+  margin: 0 auto;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain;
+  position: relative;
+}
+.wrapper .bgblock {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 346px;
+  overflow: hidden;
+}
+.wrapper .bgblock img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+
+.main {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+
+.container {
+  max-width: 576px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+@media (max-width: 992px) {
+  .container {
+    width: 100%;
+  }
+}
+
+.header {
+  padding-top: 30px;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 270px;
+}
+.header .container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.mainblock {
+  position: relative;
+}
+.mainblock::before {
+  width: 100%;
+  height: 190px;
+  background: -webkit-gradient(linear, left top, left bottom, from(rgba(0, 0, 0, 0)), to(#000));
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000 100%);
+  display: block;
+  content: "";
+  position: absolute;
+  top: -110px;
+  left: 0;
+  right: 0;
+}
+.mainblock__box {
+  position: relative;
+  z-index: 2;
+}
+
+.maintitle {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 22px;
+  text-align: center;
+  color: #fff;
+  line-height: 140%;
+  max-width: 400px;
+  margin: 0;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.p1 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  text-align: center;
+  color: #7e7e7e;
+  margin-bottom: 30px;
+}
+
+.btn {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 17px;
+  text-align: center;
+  color: #fff;
+  border: none;
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  background: none;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+  -webkit-transition: 0.23s;
+  transition: 0.23s;
+  margin-bottom: 20px;
+}
+.btn span {
+  position: absolute;
+}
+.btn:hover {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+
+.p2 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  text-align: center;
+  color: #fff;
+}
+
+.footer {
+  padding: 30px 15px;
+}
+.footer .foope {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  text-align: center;
+  color: #454545;
+  margin-top: 35px;
+}

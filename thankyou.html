@@ -1,0 +1,64 @@
+<!doctype html>
+
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teşekkürler!</title>
+    <link rel="stylesheet" href="css/leadForm.css" />
+    <script>
+      (function () {
+        function getPixelID() {
+          const urlParams = new URLSearchParams(window.location.search);
+          return urlParams.get("fbid") || "DEFAULT_PIXEL_ID";
+        }
+
+        let pixelID = getPixelID();
+
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () {
+            n.callMethod
+              ? n.callMethod.apply(n, arguments)
+              : n.queue.push(arguments);
+          };
+          if (!f._fbq) f._fbq = n;
+          n.push = n;
+          n.loaded = !0;
+          n.version = "2.0";
+          n.queue = [];
+          t = b.createElement(e);
+          t.async = !0;
+          t.src = v;
+          s = b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t, s);
+        })(
+          window,
+          document,
+          "script",
+          "https://connect.facebook.net/en_US/fbevents.js",
+        );
+
+        if (pixelID) {
+          fbq("init", pixelID);
+          fbq("track", "Lead"); // Отправляем событие регистрации
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div class="thankyou-page">
+      <div
+        class="container"
+        style="max-width: 600px; margin: 100px auto; text-align: center"
+      >
+        <h1>Chúc mừng bạn!</h1>
+        <p>Cảm ơn bạn đã đăng ký!</p>
+        <p>
+          Vui lòng kiểm tra máy tính của bạn, bạn đã nhận được thư trong email!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
